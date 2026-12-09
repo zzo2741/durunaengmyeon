@@ -1,0 +1,41 @@
+# 두루냉면 민락본점 robots.txt — 최종 수정 2026-12-08
+# 검색·AI 검색 크롤러는 모두 허용한다. (학습용 봇 GPTBot/Google-Extended/ClaudeBot 차단 여부는 팀 결정 사항)
+
+User-agent: *
+Allow: /
+
+# OpenAI
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: GPTBot
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+
+# Anthropic
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+
+# Google / Bing / Naver / Apple
+User-agent: Googlebot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Yeti
+Allow: /
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://durunaengmyeon.example/sitemap.xml

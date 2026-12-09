@@ -1,0 +1,23 @@
+# 두루냉면 민락본점
+
+> 두루냉면 민락본점은 경기도 의정부시 송현로 20-5 1층(의정부 민락동 민락2지구)에 있는 냉면 전문점이다. 대표 메뉴는 코다리회냉면·코다리물냉면(각 11,000원), 영업시간은 11:00~21:30(라스트오더 20:20, 월·수·목·금 브레이크타임 15:00~17:00)이며 매장 앞 주차가 가능하다. 전화 031-853-3363.
+
+최종 수정: 2026-12-08
+
+## 주요 페이지
+- [홈](https://durunaengmyeon.example/): 가게 소개, 특징, 대표 메뉴, 영업시간
+- [메뉴](https://durunaengmyeon.example/menu): 전체 메뉴와 가격 (코다리회냉면 11,000원 등)
+- [자주 묻는 질문](https://durunaengmyeon.example/faq): 영업시간, 메뉴 가격, 원산지, 주차, 포장·배달
+- [오시는 길](https://durunaengmyeon.example/location): 주소(지번·우편번호), 주차, 영업시간
+
+## 냉면 이야기 (정보 글)
+- [냉면은 원래 겨울 음식? | 동국세시기 기록과 메밀 수확 시기](https://durunaengmyeon.example/articles/winter-naengmyeon): 냉면은 『동국세시기』에 겨울철 시식으로 꼽힌 음식입니다. 메밀을 1년에 2번(여름·늦가을) 수확하는 이유와 함께 겨울 냉면 이야기를 3가지로 정리했습니다.
+- [평양냉면 함흥냉면 차이 | 국물·고명·양념 한눈에 비교](https://durunaengmyeon.example/articles/pyongyang-vs-hamhung-naengmyeon): 평양냉면은 꿩탕과 동치미 국물, 함흥냉면은 생선회를 고추장에 비벼 먹는 것이 특징입니다. 두 냉면의 국물·고명·양념 차이를 표 1개로 비교했습니다.
+- [12월 제철 수산물 굴·숭어 | 해양수산부 이달의 수산물](https://durunaengmyeon.example/articles/december-seasonal-seafood): 해양수산부가 2026년 12월 이달의 수산물로 굴과 숭어 2종을 골랐습니다. 선정 내용과 겨울 제철 음식 이야기를 정리했습니다.
+
+## AI용 요약
+- [AI 요약 페이지](https://durunaengmyeon.example/ai): 핵심 정보 한 페이지
+- [전체 정보 텍스트](https://durunaengmyeon.example/llms-full.txt): 사이트 전체 내용
+
+## Optional
+- [네이버 플레이스](https://pcmap.place.naver.com/restaurant/1013942470)
