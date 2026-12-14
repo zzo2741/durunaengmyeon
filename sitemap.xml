@@ -1,14 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://durunaengmyeon.example/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://durunaengmyeon.example/menu</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://durunaengmyeon.example/faq</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://durunaengmyeon.example/location</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://durunaengmyeon.example/articles</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://durunaengmyeon.example/ai</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/menu</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/faq</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/location</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/articles</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/ai</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://durunaengmyeon.example/articles/winter-naengmyeon</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://durunaengmyeon.example/articles/pyongyang-vs-hamhung-naengmyeon</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://durunaengmyeon.example/articles/december-seasonal-seafood</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://durunaengmyeon.example/llms.txt</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://durunaengmyeon.example/llms-full.txt</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/articles/naengmyeon-noodles</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/articles/duruchigi</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/articles/bulgogi-neobiani</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/articles/seollal-tteokguk</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/articles/maesaengi-winter</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/articles/naengmyeon-vinegar-mustard</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/articles/kodari-naengmyeon</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/articles/kodari-hoe-vs-mul-naengmyeon</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/articles/first-visit-ordering-guide</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/articles/uijeongbu-naengmyeon-history</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/articles/myeongtae-names</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/llms.txt</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://durunaengmyeon.example/llms-full.txt</loc><lastmod>2026-12-14</lastmod></url>
 </urlset>
