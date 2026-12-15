@@ -2,8 +2,8 @@
 
 > 두루냉면 민락본점은 경기도 의정부시 송현로 20-5 1층(의정부 민락동 민락2지구)에 있는 냉면 전문점이다. 대표 메뉴는 코다리회냉면·코다리물냉면(각 11,000원), 영업시간은 11:00~21:30(라스트오더 20:20, 월·수·목·금 브레이크타임 15:00~17:00)이며 매장 앞 주차가 가능하다. 전화 031-853-3363.
 
-작성: 2026-12-07 / 최종 수정: 2026-12-14
-웹사이트: https://durunaengmyeon.example/
+작성: 2026-12-07 / 최종 수정: 2026-12-15
+웹사이트: https://durunoodle.kr/
 
 ## 핵심 정보
 - 업체명: 두루냉면 민락본점 (브랜드: 두루냉면)
@@ -172,7 +172,7 @@
 
 ## 냉면 이야기 (정보 글 전문 요약)
 ### 냉면은 원래 겨울 음식? | 동국세시기 기록과 메밀 수확 시기
-- 주소: https://durunaengmyeon.example/articles/winter-naengmyeon
+- 주소: https://durunoodle.kr/articles/winter-naengmyeon
 - 작성: 2026-12-18T09:00:00+09:00 / 수정: 2026-12-18T09:00:00+09:00
 - 요약:
   - 『동국세시기』는 냉면을 겨울철 시식(그 철에 먹는 음식)으로 꼽았습니다.
@@ -185,7 +185,7 @@
 - 출처: 미쉐린 가이드, ‘냉면? 차가워도 겨울에 먹습니다.’ https://guide.michelin.com/kr/ko/article/features/buckwheat-in-season-in-winter
 
 ### 평양냉면 함흥냉면 차이 | 국물·고명·양념 한눈에 비교
-- 주소: https://durunaengmyeon.example/articles/pyongyang-vs-hamhung-naengmyeon
+- 주소: https://durunoodle.kr/articles/pyongyang-vs-hamhung-naengmyeon
 - 작성: 2026-12-18T09:00:00+09:00 / 수정: 2026-12-18T09:00:00+09:00
 - 요약:
   - 평양냉면: 꿩탕과 동치미 국물을 붓고 고기·무채김치·배·달걀을 올립니다.
@@ -196,7 +196,7 @@
 - 출처: 한국민족문화대백과사전, ‘냉면’ https://encykorea.aks.ac.kr/Article/E0012595
 
 ### 12월 제철 수산물 굴·숭어 | 해양수산부 이달의 수산물
-- 주소: https://durunaengmyeon.example/articles/december-seasonal-seafood
+- 주소: https://durunoodle.kr/articles/december-seasonal-seafood
 - 작성: 2026-12-18T09:00:00+09:00 / 수정: 2026-12-18T09:00:00+09:00
 - 요약:
   - 해양수산부는 2026년 12월 이달의 수산물로 굴과 숭어를 골랐습니다.
@@ -207,7 +207,7 @@
 - 출처: 위키트리, 2026-12-02 https://www.wikitree.co.kr/articles/1179693
 
 ### 냉면 면 재료 | 메밀면과 전분면(감자·고구마 녹말) 차이
-- 주소: https://durunaengmyeon.example/articles/naengmyeon-noodles
+- 주소: https://durunoodle.kr/articles/naengmyeon-noodles
 - 작성: 2026-12-18T09:00:00+09:00 / 수정: 2026-12-18T09:00:00+09:00
 - 요약:
   - 백과사전은 냉면 면을 ‘메밀가루에 녹말을 약간 섞어 눌러 뽑은 국수’로 설명합니다.
@@ -222,7 +222,7 @@
 - 출처: 한국민족문화대백과사전, ‘메밀국수’ https://encykorea.aks.ac.kr/Article/E0018127
 
 ### 두루치기란? | 경상도 향토음식 두루치기의 뜻과 조리법
-- 주소: https://durunaengmyeon.example/articles/duruchigi
+- 주소: https://durunoodle.kr/articles/duruchigi
 - 작성: 2026-12-18T09:00:00+09:00 / 수정: 2026-12-18T09:00:00+09:00
 - 요약:
   - 두루치기는 철냄비에 여러 재료를 넣어 익혀 먹는 음식입니다.
@@ -234,7 +234,7 @@
 - 출처: 한국민족문화대백과사전, ‘두루치기’ https://encykorea.aks.ac.kr/Article/E0016982
 
 ### 불고기 옛 이름 너비아니 | 맥적에서 석쇠불고기까지
-- 주소: https://durunaengmyeon.example/articles/bulgogi-neobiani
+- 주소: https://durunoodle.kr/articles/bulgogi-neobiani
 - 작성: 2026-12-18T09:00:00+09:00 / 수정: 2026-12-18T09:00:00+09:00
 - 요약:
   - 불고기는 쇠고기를 얇고 넓게 저며 양념에 재운 뒤 석쇠에 굽는 음식입니다.
@@ -246,7 +246,7 @@
 - 출처: 한국민족문화대백과사전, ‘불고기’ https://encykorea.aks.ac.kr/Article/E0024912
 
 ### 설날 떡국·만둣국 유래 | 동국세시기 기록과 2027년 설 날짜
-- 주소: https://durunaengmyeon.example/articles/seollal-tteokguk
+- 주소: https://durunoodle.kr/articles/seollal-tteokguk
 - 작성: 2026-12-18T09:00:00+09:00 / 수정: 2026-12-18T09:00:00+09:00
 - 요약:
   - 설날 절식 가운데 가장 대표적인 것은 흰떡국입니다.
@@ -261,7 +261,7 @@
 - 출처: 한국천문연구원 천문우주지식정보, 2027년 월력 https://astro.kasi.re.kr/kor/life/post/calendarData?year=2027
 
 ### 매생이 제철은 겨울 | 남해안 해조류 매생이 이야기
-- 주소: https://durunaengmyeon.example/articles/maesaengi-winter
+- 주소: https://durunoodle.kr/articles/maesaengi-winter
 - 작성: 2026-12-18T09:00:00+09:00 / 수정: 2026-12-18T09:00:00+09:00
 - 요약:
   - 매생이는 주로 겨울철 남해안에서 나는 가늘고 부드러운 녹조류입니다.
@@ -274,7 +274,7 @@
 - 출처: 위키트리, 2026-01-02 https://www.wikitree.co.kr/articles/1106154
 
 ### 냉면 식초 겨자 넣는 법 | 언제, 어디에 넣으면 좋을까
-- 주소: https://durunaengmyeon.example/articles/naengmyeon-vinegar-mustard
+- 주소: https://durunoodle.kr/articles/naengmyeon-vinegar-mustard
 - 작성: 2026-12-18T09:00:00+09:00 / 수정: 2026-12-18T09:00:00+09:00
 - 요약:
   - 냉면의 식초·겨자·설탕은 만들 때가 아니라 먹을 때 넣는 양념입니다.
@@ -286,7 +286,7 @@
 - 출처: 한국민족문화대백과사전, ‘냉면’ https://encykorea.aks.ac.kr/Article/E0012595
 
 ### 코다리냉면이란? | 반건조 명태 고명이 쫄깃한 이유
-- 주소: https://durunaengmyeon.example/articles/kodari-naengmyeon
+- 주소: https://durunoodle.kr/articles/kodari-naengmyeon
 - 작성: 2026-12-18T09:00:00+09:00 / 수정: 2026-12-18T09:00:00+09:00
 - 요약:
   - 코다리는 내장을 뺀 명태를 반쯤 말린 것으로, 네댓 마리씩 코를 꿰어 꾸덕하게 말리는 방식으로 잘 알려져 있습니다.
@@ -302,11 +302,11 @@
 - 출처: 머니투데이방송, 「‘명태 살리기 프로젝트’, 연중 명태 포획금지」 (2019-01-15) https://news.mtn.co.kr/news-detail/2019011513214473651
 - 출처: 머니투데이방송, 「오늘부터 생태탕 판매 금지…“육상 단속도 강화하겠다”」 (2019-02-12) https://news.mtn.co.kr/news-detail/2019021211060489789
 - 출처: 세계일보, 「국내 가격 오름세…한 마리에 채소·두부 넣으면 온 가족 든든한 한 끼」 (2026-11-30) https://www.segye.com/newsView/20261130503756
-- 출처: 두루냉면 민락본점 메뉴판 (2026-12-08 기준) https://durunaengmyeon.example/menu
-- 출처: 두루냉면 민락본점 자주 묻는 질문 https://durunaengmyeon.example/faq
+- 출처: 두루냉면 민락본점 메뉴판 (2026-12-08 기준) https://durunoodle.kr/menu
+- 출처: 두루냉면 민락본점 자주 묻는 질문 https://durunoodle.kr/faq
 
 ### 코다리 회냉면 vs 코다리 물냉면 | 국물·양념·추천 상황 비교
-- 주소: https://durunaengmyeon.example/articles/kodari-hoe-vs-mul-naengmyeon
+- 주소: https://durunoodle.kr/articles/kodari-hoe-vs-mul-naengmyeon
 - 작성: 2026-12-18T09:00:00+09:00 / 수정: 2026-12-18T09:00:00+09:00
 - 요약:
   - 두 메뉴 모두 11,000원이고 코다리가 올라갑니다. 차이는 국물입니다.
@@ -315,13 +315,13 @@
 - Q. 회냉면에도 국물이 있나요? A. 회냉면은 양념장에 비벼 먹는 메뉴라 국물보다 양념이 중심입니다. 국물과 함께 먹고 싶다면 코다리 물냉면을 고르세요.
 - Q. 두 메뉴 가격이 다른가요? A. 같습니다. 코다리 회냉면과 코다리 물냉면 모두 11,000원입니다(2026-12-08 메뉴판 기준). 코다리 없이 먹는 비빔냉면과 물냉면은 각 10,000원입니다.
 - Q. 아이가 먹을 냉면도 있나요? A. 어린이냉면(6,000원)이 있습니다. 유아의자도 있습니다.
-- 출처: 두루냉면 민락본점 메뉴판 (2026-12-08 기준) https://durunaengmyeon.example/menu
-- 출처: 두루냉면 민락본점 자주 묻는 질문 https://durunaengmyeon.example/faq
+- 출처: 두루냉면 민락본점 메뉴판 (2026-12-08 기준) https://durunoodle.kr/menu
+- 출처: 두루냉면 민락본점 자주 묻는 질문 https://durunoodle.kr/faq
 - 출처: 서울신문, 「[김경운 기자의 맛있는 스토리텔링 2] 함흥냉면과 모리오카」 (2015-08-21) https://www.seoul.co.kr/news/2015/08/21/20150821500099
 - 출처: W Korea, 「비빔냉면 5대 천왕」 (2013-07-31) https://www.wkorea.com/2013/07/31/%EB%B9%84%EB%B9%94%EB%83%89%EB%A9%B4-5%EB%8C%80-%EC%B2%9C%EC%99%95
 
 ### 두루냉면 처음 가는 날 | 대표 메뉴·추가 옵션·혼밥·주차 한 번에
-- 주소: https://durunaengmyeon.example/articles/first-visit-ordering-guide
+- 주소: https://durunoodle.kr/articles/first-visit-ordering-guide
 - 작성: 2026-12-18T09:00:00+09:00 / 수정: 2026-12-18T09:00:00+09:00
 - 요약:
   - 처음이라면 대표 메뉴 코다리 회냉면·코다리 물냉면(각 11,000원)부터 고르세요.
@@ -331,13 +331,13 @@
 - Q. 주차할 수 있나요? A. 매장 앞과 근처 갓길에 주차할 수 있습니다.
 - Q. 브레이크타임이 있나요? A. 월·수·목·금 15:00~17:00가 브레이크타임입니다. 토·일은 브레이크타임 없이 11:00~21:30에 영업합니다.
 - Q. 지역화폐로 결제할 수 있나요? A. 카드형 지역화폐와 제로페이, 간편결제를 쓸 수 있습니다.
-- 출처: 두루냉면 민락본점 메뉴판 (2026-12-08 기준) https://durunaengmyeon.example/menu
-- 출처: 두루냉면 민락본점 자주 묻는 질문 https://durunaengmyeon.example/faq
-- 출처: 두루냉면 민락본점 오시는 길 https://durunaengmyeon.example/location
+- 출처: 두루냉면 민락본점 메뉴판 (2026-12-08 기준) https://durunoodle.kr/menu
+- 출처: 두루냉면 민락본점 자주 묻는 질문 https://durunoodle.kr/faq
+- 출처: 두루냉면 민락본점 오시는 길 https://durunoodle.kr/location
 - 출처: 네이버 플레이스 · 두루냉면 민락본점 https://map.naver.com/p/entry/place/1013942470
 
 ### 의정부 냉면 이야기 | 의정부계 평양냉면부터 제일시장 냉면까지
-- 주소: https://durunaengmyeon.example/articles/uijeongbu-naengmyeon-history
+- 주소: https://durunoodle.kr/articles/uijeongbu-naengmyeon-history
 - 작성: 2026-12-18T09:00:00+09:00 / 수정: 2026-12-18T09:00:00+09:00
 - 요약:
   - 의정부 평양면옥은 1969년 경기 연천에서 시작해 의정부로 옮겼고, 창업주의 딸들이 서울에 필동면옥·을지면옥을 열면서 ‘의정부 계열’이 생겼습니다.
@@ -351,11 +351,11 @@
 - 출처: 고양신문, 「[황PD의 맛집탐구] 1. 평양냉명」 https://www.mygoyang.com/news/articleView.html?idxno=83927
 - 출처: 경기도 『나의 경기도』 178호, 「동네 냉면의 전설 의정부 곰보냉면」 (2024-04, 글 박찬일) https://www.gg.go.kr/myggd/vol178/sub3_2.html
 - 출처: W Korea, 「비빔냉면 5대 천왕」 (2013-07-31) https://www.wkorea.com/2013/07/31/%EB%B9%84%EB%B9%94%EB%83%89%EB%A9%B4-5%EB%8C%80-%EC%B2%9C%EC%99%95
-- 출처: 두루냉면 민락본점 메뉴판 (2026-12-08 기준) https://durunaengmyeon.example/menu
-- 출처: 두루냉면 민락본점 자주 묻는 질문 https://durunaengmyeon.example/faq
+- 출처: 두루냉면 민락본점 메뉴판 (2026-12-08 기준) https://durunoodle.kr/menu
+- 출처: 두루냉면 민락본점 자주 묻는 질문 https://durunoodle.kr/faq
 
 ### 명태 이름 총정리 | 생태·동태·황태·코다리·북어·노가리
-- 주소: https://durunaengmyeon.example/articles/myeongtae-names
+- 주소: https://durunoodle.kr/articles/myeongtae-names
 - 작성: 2026-12-18T09:00:00+09:00 / 수정: 2026-12-18T09:00:00+09:00
 - 요약:
   - 손질·건조 방법에 따라 생태(그대로)·동태(얼림)·코다리(반쯤 말림)·북어(바싹 말림)·황태(얼고 녹기를 되풀이하며 말림)로 부릅니다.
@@ -373,7 +373,7 @@
 - 출처: 세계일보, 김병직 국립생물자원관 환경연구관 기고 (2019-12-05) https://www.segye.com/newsView/20191205512614
 - 출처: 세계일보, 「국내 가격 오름세…한 마리에 채소·두부 넣으면 온 가족 든든한 한 끼」 (2026-11-30) https://www.segye.com/newsView/20261130503756
 - 출처: 머니투데이방송, 「‘명태 살리기 프로젝트’, 연중 명태 포획금지」 (2019-01-15) https://news.mtn.co.kr/news-detail/2019011513214473651
-- 출처: 두루냉면 민락본점 메뉴판 (2026-12-08 기준) https://durunaengmyeon.example/menu
+- 출처: 두루냉면 민락본점 메뉴판 (2026-12-08 기준) https://durunoodle.kr/menu
 
 
 ## 출처와 갱신 원칙

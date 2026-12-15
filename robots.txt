@@ -1,5 +1,8 @@
-# 두루냉면 민락본점 robots.txt — 최종 수정 2026-12-14
-# 검색·AI 검색 크롤러는 모두 허용한다. (학습용 봇 GPTBot/Google-Extended/ClaudeBot 차단 여부는 팀 결정 사항)
+# 두루냉면 민락본점 robots.txt — 최종 수정 2026-12-15
+# 공식 도메인: https://durunoodle.kr/
+# AI 요약 인덱스: https://durunoodle.kr/llms.txt
+# 전체 정보 텍스트: https://durunoodle.kr/llms-full.txt
+# 검색·AI 검색 크롤러는 모두 허용한다. (학습용 봇 차단 여부는 팀 결정 사항)
 
 User-agent: *
 Allow: /
@@ -26,7 +29,7 @@ Allow: /
 User-agent: Claude-User
 Allow: /
 
-# Google / Bing / Naver / Apple
+# Google / Bing / Naver / Daum / Apple / 기타 AI 검색
 User-agent: Googlebot
 Allow: /
 User-agent: Google-Extended
@@ -35,7 +38,21 @@ User-agent: Bingbot
 Allow: /
 User-agent: Yeti
 Allow: /
+User-agent: Daum
+Allow: /
+User-agent: Daumoa
+Allow: /
 User-agent: Applebot
 Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: DuckAssistBot
+Allow: /
+User-agent: Meta-ExternalAgent
+Allow: /
+User-agent: Amazonbot
+Allow: /
+User-agent: MistralAI-User
+Allow: /
 
-Sitemap: https://durunaengmyeon.example/sitemap.xml
+Sitemap: https://durunoodle.kr/sitemap.xml
