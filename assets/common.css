@@ -264,11 +264,15 @@ mark.tbd{background:color-mix(in srgb,var(--red) 14%,transparent);color:var(--re
 .authorbox{display:block;background:var(--paper);border-radius:var(--r);padding:16px 18px;margin:24px 0;font-size:14.5px;color:var(--ink2)}
 .authorbox strong{display:block;color:var(--ink);margin-bottom:4px}
 .feed{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:22px}
-.feed .card{display:grid;gap:12px}
-.feed .card img{border-radius:var(--r);width:100%;aspect-ratio:1200/630;object-fit:cover}
+.feed .card{position:relative;display:grid;gap:12px;cursor:pointer}
+.feed .card picture{display:block;overflow:hidden;border-radius:var(--r)}
+.feed .card img{border-radius:var(--r);width:100%;aspect-ratio:1200/630;object-fit:cover;transition:transform .25s ease}
 .feed .card h2,.feed .card h3{font-size:19px;margin:0;line-height:1.35}
 .feed .card h2 a,.feed .card h3 a{text-decoration:none}
-.feed .card h2 a:hover,.feed .card h3 a:hover{color:var(--red-ink)}
+.feed .card h2 a::after,.feed .card h3 a::after{content:"";position:absolute;inset:0}
+.feed .card:hover h2 a,.feed .card:hover h3 a,.feed .card h2 a:hover,.feed .card h3 a:hover{color:var(--red-ink)}
+.feed .card:has(a:focus-visible){outline:2px solid var(--red);outline-offset:6px;border-radius:var(--r)}
+.feed .card h2 a:focus-visible,.feed .card h3 a:focus-visible{outline:none}
 .feed .card p{font-size:15px;color:var(--ink2);margin-top:6px}
 .feed .card .tag{margin:0 0 4px}
 .pg-feed .band h1{margin:6px 0 12px}
@@ -396,6 +400,7 @@ dl.info.icons dt svg{width:18px;height:18px;color:var(--red-ink)}
 @media (prefers-reduced-motion:no-preference){
   .hero-ph img{animation:settle 1.4s cubic-bezier(.2,.7,.2,1) both}
   .plate{animation:rise .7s .15s cubic-bezier(.2,.7,.2,1) both}
+  .feed .card:hover img{transform:scale(1.03)}
   @keyframes settle{from{transform:scale(1.05)}to{transform:none}}
   @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 }
